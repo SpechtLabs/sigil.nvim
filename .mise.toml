@@ -9,7 +9,7 @@ lua-language-server = "3.19.2"
 tree-sitter = "0.27.2"
 actionlint = "1.7.12"
 # actionlint runs shellcheck on every `run:` script when it's on PATH.
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 # The end-to-end test runs against this release of sigil, and skips while it
 # predates `sigil lsp`. Renovate moves it to new releases.
 "github:SpechtLabs/sigil" = "0.8.3"
