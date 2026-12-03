@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/SpechtLabs/sigil.nvim/compare/v0.1.0...v0.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **treesitter:** sync the queries with sigil v0.8.3 ([#19](https://github.com/SpechtLabs/sigil.nvim/issues/19)) ([ac67327](https://github.com/SpechtLabs/sigil.nvim/commit/ac673276b856ffea1dc9220399f6f2d2677cc45d))
+
 ## 0.1.0 (2026-10-06)
 
 
