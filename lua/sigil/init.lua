@@ -9,7 +9,7 @@ local M = {}
 
 -- The plugin's version, for bug reports. release-please rewrites it in each
 -- release pull request.
-M.version = "0.0.0" -- x-release-please-version
+M.version = "0.1.1" -- x-release-please-version
 
 local configured = false
 

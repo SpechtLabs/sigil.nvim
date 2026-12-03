@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/SpechtLabs/sigil.nvim/compare/v0.1.0...v0.1.1) (2026-12-03)
+
+
+### Fixed
+
+- Update syntax highlighting, folding, indentation and text objects for Sigil files to match Sigil v0.8.3. Run `:TSUpdate sigil` to rebuild your parser.
+
 ## 0.1.0 (2026-10-06)
 
 
