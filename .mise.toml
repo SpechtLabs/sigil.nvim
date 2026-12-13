@@ -3,7 +3,7 @@
 [tools]
 neovim = "0.13.0"
 stylua = "2.6.0"
-lua-language-server = "3.19.2"
+lua-language-server = "3.19.4"
 # nvim-treesitter main builds parsers with it; the parser tests and the
 # install test need it.
 tree-sitter = "0.27.2"
