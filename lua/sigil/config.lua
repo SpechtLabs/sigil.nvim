@@ -169,7 +169,7 @@ end
 
 --- The command that starts the language server.
 ---@param options? sigil.Options
----@return string[]|fun(...): vim.lsp.rpc.PublicClient
+---@return string[]|fun(...): table
 function M.lsp_cmd(options)
   options = options or M.options
   return options.lsp.cmd or { options.path, "lsp", "--stdio" }
