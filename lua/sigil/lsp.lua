@@ -183,6 +183,7 @@ function M.probe(cmd, opts)
     method = "initialize",
     params = {
       processId = vim.NIL,
+      ---@diagnostic disable-next-line: deprecated -- kept for Neovim 0.11, the oldest supported release
       rootUri = opts.root and vim.uri_from_fname(opts.root) or vim.NIL,
       capabilities = vim.empty_dict(),
     },

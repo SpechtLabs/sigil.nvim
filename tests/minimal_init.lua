@@ -1,7 +1,7 @@
 -- The init file of every child Neovim the tests start: the plugin and
 -- mini.test on the runtimepath, nothing from your own config.
 
-local root = vim.env.SIGIL_NVIM_ROOT
+local root = assert(vim.env.SIGIL_NVIM_ROOT, "SIGIL_NVIM_ROOT is not set")
 vim.opt.rtp:prepend(root)
 vim.opt.rtp:append(vim.fs.joinpath(root, ".tests", "deps", "mini.test"))
 vim.opt.swapfile = false
