@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/SpechtLabs/sigil.nvim/compare/v0.1.1...v0.1.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* clear the typecheck warnings from Neovim 0.13 and lua-language-server 3.19.4 ([#45](https://github.com/SpechtLabs/sigil.nvim/issues/45)) ([010ac6c](https://github.com/SpechtLabs/sigil.nvim/commit/010ac6cab202d2e0ead89381cacd669aaec93eae))
+
 ## [0.1.1](https://github.com/SpechtLabs/sigil.nvim/compare/v0.1.0...v0.1.1) (2026-12-03)
 
 
