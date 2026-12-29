@@ -2,9 +2,11 @@ name: Pull Request Hygiene
 
 # release-please derives the next version and the changelog from commit
 # titles, and squash merges take the pull request's title.
-
+#
+# It runs on pull_request, because GitHub refuses to start this workflow on
+# pull_request_target.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, edited, synchronize]
 
 jobs:
